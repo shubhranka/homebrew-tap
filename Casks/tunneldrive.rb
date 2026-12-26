@@ -1,9 +1,9 @@
 cask "tunneldrive" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "26df1080d7ccd28634e0a356aff4d819a8ceec74cca3b8dbb31ef4d1a261eaaf",
-         intel: "b6dde2f97611ed16af1939a6afd028e8b3d2b187bab81776dbd0310b21492dbc"
+  version "0.1.2"
+  sha256 arm:   "1848bea84a269016a7a0d8408f0a6e437d13c590fbddd450810431a84806616f",
+         intel: "603fd603c0da0db40f569083dfc846b148a320f1ff5b0f7c72c81cfb605b13e4"
 
   url "https://github.com/shubhranka/tunneldrive/releases/download/v#{version}/TunnelDrive_#{version}_#{arch}.dmg"
   name "TunnelDrive"
